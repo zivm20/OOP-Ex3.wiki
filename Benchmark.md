@@ -5,6 +5,17 @@ Since in Ex2 I used the most simple solution of just searching each possible rou
 These results can be found under benchmark/python_out.csv
 
 
+### Running the benchmark
+
+The benchmark can be run using benchmark.py
+
+The parameters for the benchmarks are in benchmark/params.txt, the format is as follows 
+
+json / (node1,node2) (node1,node2) (node1 node2)... / (node1,node2,....) (node1,node2,...)
+
+The first segment is the JSON file that is being targeted in benchmark/graphs, the second segment is node pairs to run shortest_path on and the third segment is node lists to run TSP on 
+ 
+
 ### pc specs:
 
 intel i5-7600k CPU
