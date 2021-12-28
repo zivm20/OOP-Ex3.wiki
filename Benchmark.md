@@ -8,5 +8,6 @@ These results can be found under benchmark/python_out.csv
 ### pc specs:
 
 intel i5-7600k CPU
-16 GB DDR 4 RAM running at 2133
+
+16 GB DDR 4 RAM running at 2133MHz
 
